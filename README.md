@@ -80,7 +80,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Photoresizeinkb Domain Security](https://apis.io/security/photoresizeinkb/photoresizeinkb-domain-security/)
+- [Photo Resize in KB Domain Security](https://apis.io/security/photoresizeinkb/photoresizeinkb-domain-security/)
 
 ## Where to find this API
 
@@ -92,7 +92,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 8.0** — minimal · rubric 0.27.0 · scored 2026-11-08
+**Kin Score 6.7** — minimal · rubric 0.28.0 · scored 2026-11-26
 
 | Facet | Score |
 |---|---|
@@ -101,7 +101,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 9.5 |
-| Access clarity | 10.5 |
+| Access clarity | 8.5 |
 
 **Agent readiness 3.1** — human-only
 
@@ -130,7 +130,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
 
-**Regulatory alignment 9.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 3.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/photoresizeinkb/](https://apis.io/providers/photoresizeinkb/).
 
